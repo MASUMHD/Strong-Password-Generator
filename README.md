@@ -1,12 +1,40 @@
-# React + Vite
+# 🔐 Ultra Strong Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Generate ultra-secure passwords instantly with a modern, animated, and fully customizable UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- **Random & Secure Passwords:** Generate strong passwords using letters, numbers, symbols, and spaces.
+- **Customizable Options:**
+  - Include/exclude lowercase letters
+  - Include/exclude uppercase letters
+  - Include/exclude numbers
+  - Include/exclude symbols
+  - Avoid ambiguous characters
+  - Allow spaces
+- **Password Strength Meter:** Real-time entropy calculation with visual feedback.
+- **Copy to Clipboard:** Easily copy passwords with a single click.
+- **Smooth Animations:** Powered by Framer Motion for interactive experience.
+- **Modern UI:** Clean interface using React Icons & Lucide Icons.
+- **Responsive Design:** Works perfectly on mobile, tablet, and desktop.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** React.js, Tailwind CSS, Framer Motion
+- **Backend (optional):** Node.js
+- **Icons:** React Icons, Lucide Icons
+- **Languages:** JavaScript (ES6+)
+
+---
+
+## ⚡ Getting Started
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/yourusername/ultra-strong-password-generator.git
+cd ultra-strong-password-generator
