@@ -130,7 +130,6 @@ export default function App() {
           transition={{ repeat: Infinity, duration: 8, ease: "easeInOut" }}
         />
       </motion.div>
-      
 
       {/* Header */}
       <motion.header
@@ -194,37 +193,43 @@ export default function App() {
                   <label className="text-xs text-slate-400">
                     Generated Password
                   </label>
-                  <div className="mt-1 flex items-center gap-2">
-                    <input
-                      ref={inputRef}
-                      type={reveal ? "text" : "password"}
-                      readOnly
-                      value={password}
-                      className="w-full rounded-xl border border-white/10 bg-slate-800/70 px-3 py-3 font-mono text-sm tracking-wider outline-none ring-0 focus:border-indigo-400/40"
-                    />
-                    <button
-                      onClick={() => setReveal((v) => !v)}
-                      className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-slate-800/70 transition hover:border-white/20 hover:bg-slate-800"
-                    >
-                      {reveal ? (
-                        <EyeOff className="h-5 w-5" />
-                      ) : (
-                        <Eye className="h-5 w-5" />
-                      )}
-                    </button>
-                    <button
-                      onClick={copyToClipboard}
-                      className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-slate-800/70 transition hover:border-white/20 hover:bg-slate-800"
-                    >
-                      {copied ? (
-                        <Check className="h-5 w-5" />
-                      ) : (
-                        <Copy className="h-5 w-5" />
-                      )}
-                    </button>
+
+                  <div className="mb-1 flex flex-col gap-2">
+                    <div className="flex-1">
+                      <div className="mt-1 flex items-center gap-2">
+                        <input
+                          ref={inputRef}
+                          type={reveal ? "text" : "password"}
+                          readOnly
+                          value={password}
+                          className="w-full rounded-xl border border-white/10 bg-slate-800/70 px-3 py-3 font-mono text-sm tracking-wider outline-none ring-0 focus:border-indigo-400/40"
+                        />
+                        <button
+                          onClick={() => setReveal((v) => !v)}
+                          className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-slate-800/70 transition hover:border-white/20 hover:bg-slate-800"
+                        >
+                          {reveal ? (
+                            <EyeOff className="h-5 w-5" />
+                          ) : (
+                            <Eye className="h-5 w-5" />
+                          )}
+                        </button>
+                        <button
+                          onClick={copyToClipboard}
+                          className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-slate-800/70 transition hover:border-white/20 hover:bg-slate-800"
+                        >
+                          {copied ? (
+                            <Check className="h-5 w-5" />
+                          ) : (
+                            <Copy className="h-5 w-5" />
+                          )}
+                        </button>
+                      </div>
+                    </div>
+
                     <button
                       onClick={generate}
-                      className="inline-flex h-11 items-center gap-2 rounded-xl border border-indigo-400/30 bg-indigo-500/10 px-4 font-medium transition hover:bg-indigo-500/20"
+                      className="w-full inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-indigo-400/30 bg-indigo-500/10 font-medium transition hover:bg-indigo-500/20"
                     >
                       <RefreshCw className="h-4 w-4" /> Generate
                     </button>
