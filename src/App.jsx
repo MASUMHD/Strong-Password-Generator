@@ -1,8 +1,10 @@
+/* eslint-disable no-unused-vars */
 import { useEffect, useMemo, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { FaUserShield } from "react-icons/fa";
+import { FaJs, FaNodeJs, FaUserShield } from "react-icons/fa";
 import { Copy, Check, RefreshCw, Shield, Eye, EyeOff, Zap } from "lucide-react";
 import Hello from "./Hello";
+import { GrReactjs } from "react-icons/gr";
 function randomInt(max) {
   const array = new Uint32Array(1);
   window.crypto.getRandomValues(array);
@@ -166,12 +168,21 @@ export default function App() {
             <p className="text-sm text-slate-400 text-center mb-2">
               Frontend & MERN Stack Developer
             </p>
-            <div className="flex gap-3 mt-2">
-              <span className="px-3 py-1 text-xs bg-green-500/20 text-green-400 rounded-full">
-                React
+            <div className="flex gap-3 mt-2 ">
+              {/* <span className="px-3 py-1 text-xs bg-green-500/20 text-green-400 rounded-full">
+                React.js
               </span>
               <span className="px-3 py-1 text-xs bg-indigo-500/20 text-indigo-400 rounded-full">
                 Node.js
+              </span> */}
+              <span className="px-2 py-2 text-xs bg-green-500/20 text-green-400 rounded-full">
+                <GrReactjs size={20} />
+              </span>
+              <span className="px-2 py-2 text-xs bg-indigo-500/20 text-indigo-400 rounded-full">
+                <FaNodeJs size={20} />
+              </span>
+              <span className="px-2 py-2 text-xs bg-yellow-500/20 text-yellow-400 rounded-full">
+                <FaJs size={20} />
               </span>
             </div>
           </div>
